@@ -1,0 +1,596 @@
+/* 1. CSS Reset & Variables */
+:root {
+  --color-primary: #5a5cff; /* Blue/purple */
+  --color-secondary: #00e0b3; /* Teal */
+  --color-dark: #1f2937;
+  --color-light: #f9fafb;
+  --font-family: 'Poppins', sans-serif;
+  --max-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-dark);
+  background-color: var(--color-light);
+  line-height: 1.6;
+}
+
+/* 2. Header & Navigation */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--color-dark);
+  margin-left: 20px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--color-primary);
+}
+
+.cta-nav {
+  background-color: var(--color-primary);
+  color: var(--color-light) !important;
+  padding: 8px 15px;
+  border-radius: 5px;
+  margin-left: 30px;
+}
+
+/* 3. Hero Section (The ASTONISHING Part) */
+.hero-section {
+  display: flex;
+  max-width: var(--max-width);
+  margin: 4rem auto;
+  padding: 0 2rem;
+  min-height: 500px;
+  align-items: center;
+}
+
+.hero-content {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.hero-visual {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  color: var(--color-dark);
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: #4b5563;
+  margin-bottom: 2rem;
+}
+
+/* CTAs (General Buttons - Used in Hero) */
+.cta-group button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.cta-main {
+  background-color: var(--color-primary);
+  color: var(--color-light);
+  margin-right: 15px;
+}
+
+.cta-main:hover {
+  background-color: #4a4bcf;
+}
+
+.cta-secondary {
+  background-color: transparent;
+  border: 2px solid var(--color-dark);
+  color: var(--color-dark);
+}
+
+.cta-secondary:hover {
+  background-color: var(--color-dark);
+  color: var(--color-light);
+}
+
+/* Mockup Cards (Visual Flare) */
+.mockup-card {
+  position: absolute;
+  width: 250px;
+  padding: 20px;
+  border-radius: 15px;
+  background-color: var(--color-light);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid var(--color-secondary);
+  transition: transform 0.5s ease;
+}
+
+#mockup-card-1 {
+  top: 50px;
+  left: 10%;
+  z-index: 2;
+}
+
+#mockup-card-2 {
+  bottom: 50px;
+  right: 10%;
+  transform: rotate(5deg);
+  z-index: 1;
+}
+
+/* 4. Feature Section (JS Interaction Area) */
+.feature-section {
+  max-width: 900px;
+  margin: 5rem auto;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.tabs-container {
+  margin-top: 30px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tab-buttons {
+  display: flex;
+  justify-content: center;
+  background-color: #e5e7eb;
+  border-bottom: 1px solid #ccc;
+}
+
+.tab-buttons button {
+  flex-grow: 1;
+  padding: 15px;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.tab-buttons button.active {
+  background-color: var(--color-light);
+  color: var(--color-primary);
+}
+
+.tab-content {
+  padding: 20px;
+  text-align: left;
+  background-color: var(--color-light);
+}
+
+.tab-pane {
+  display: none;
+}
+
+.tab-pane.active {
+  display: block;
+  animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 5. SOCIAL PROOF SECTION */
+.proof-section {
+  background-color: var(--color-dark);
+  color: var(--color-light);
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.proof-section h2 {
+  color: var(--color-light);
+  margin-bottom: 3rem;
+}
+
+.testimonial-grid {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.testimonial-card {
+  background-color: #374151;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: left;
+  border-top: 5px solid var(--color-secondary);
+}
+
+.testimonial-card p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  font-style: italic;
+  color: #d1d5db;
+}
+
+.testimonial-card .author {
+  border-top: 1px solid #4b5563;
+  padding-top: 10px;
+}
+
+.testimonial-card .name {
+  display: block;
+  font-weight: 600;
+  color: var(--color-light);
+}
+
+.testimonial-card .title {
+  font-size: 0.9rem;
+  color: var(--color-secondary);
+}
+
+/* 6. PRICING SECTION */
+.pricing-section {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.pricing-section h2 {
+  margin-bottom: 3rem;
+}
+
+.pricing-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.price-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--color-light);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  width: 300px;
+  text-align: center;
+  position: relative;
+  border: 1px solid #e5e7eb;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.price-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.price-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.price-card .price {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin: 10px 0;
+}
+
+.price-card .price span {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #6b7280;
+}
+
+.price-card .desc {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.price-card ul {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.price-card ul li {
+  padding: 8px 0;
+  border-bottom: 1px dashed #e5e7eb;
+  color: var(--color-dark);
+  font-size: 0.95rem;
+}
+
+.price-card ul li:last-child {
+  border-bottom: none;
+}
+
+/* Custom Pricing Buttons */
+.cta-pricing-main,
+.cta-pricing-secondary {
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  width: 100%;
+}
+
+.cta-pricing-main {
+  background-color: var(--color-secondary);
+  color: var(--color-dark);
+  border: 2px solid var(--color-secondary);
+  box-shadow: 0 4px 15px rgba(0, 224, 179, 0.4);
+}
+
+.cta-pricing-main:hover {
+  background-color: #00c99f;
+  box-shadow: 0 6px 20px rgba(0, 224, 179, 0.6);
+  transform: translateY(-2px);
+}
+
+.cta-pricing-secondary {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+}
+
+.cta-pricing-secondary:hover {
+  background-color: var(--color-primary);
+  color: var(--color-light);
+  transform: translateY(-1px);
+}
+
+/* Highlighted Plan */
+.price-card.popular {
+  border: 3px solid var(--color-secondary);
+  transform: scale(1.05);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.price-card.popular:hover {
+  transform: scale(1.07);
+}
+
+.popular-tag {
+  position: absolute;
+  top: 0;
+  right: -2px;
+  background-color: var(--color-secondary);
+  color: var(--color-dark);
+  font-weight: 600;
+  padding: 5px 15px;
+  border-radius: 0 15px 0 15px;
+  font-size: 0.8rem;
+}
+
+/* 7. CONTACT SECTION */
+.contact-section {
+  background-color: var(--color-light);
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.contact-section h2 {
+  margin-bottom: 0.5rem;
+}
+
+.contact-subtitle {
+  font-size: 1.1rem;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+  padding: 30px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: var(--color-dark);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: var(--font-family);
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--color-primary);
+  outline: none;
+}
+
+.contact-submit-btn {
+  width: 100%;
+  padding: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 8px;
+}
+
+/* 8. Footer */
+footer {
+  text-align: center;
+  padding: 2rem 0;
+  border-top: 1px solid #e5e7eb;
+  color: #6b7280;
+}
+
+/* ------------------------------------ */
+/* 9. RESPONSIVENESS (Screens <= 768px) */
+/* ------------------------------------ */
+@media (max-width: 768px) {
+  /* HEADER FIX: Allow Nav to Wrap and Center */
+  header {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 1rem 1rem;
+  }
+
+  .logo {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    font-size: 0.9rem;
+  }
+
+  nav a {
+    margin-left: 0;
+    padding: 5px 0;
+  }
+
+  .cta-nav {
+    margin-left: 10px;
+    padding: 5px 10px;
+  }
+
+  /* HERO SECTION STACKING */
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    margin: 2rem auto;
+  }
+
+  .hero-content {
+    padding-right: 0;
+    margin-bottom: 20px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  /* Centers the CTA buttons */
+  .cta-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .cta-group button {
+    width: 80%;
+    margin-right: 0 !important;
+  }
+
+  /* HERO VISUAL ADJUSTMENTS (Show Both Cards) */
+  .hero-visual {
+    flex-direction: column;
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0;
+  }
+
+  .mockup-card {
+    width: 90%;
+    position: static;
+    margin: 15px auto;
+    transform: none !important;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  /* FIX: Ensure both mockup cards are visible */
+  #mockup-card-2 {
+    display: block;
+    transform: none !important;
+  }
+
+  /* GENERAL LAYOUT ADJUSTMENTS */
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-grid {
+    gap: 20px;
+  }
+
+  .price-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 100%;
+    transform: none !important;
+  }
+
+  /* CONTACT SECTION MOBILE ADJUSTMENTS */
+  .contact-section {
+    padding: 3rem 1rem;
+  }
+
+  .contact-form {
+    padding: 20px;
+  }
+}

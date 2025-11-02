@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AstroLaunch - Launch Your Vision</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">AstroLaunch</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a href="#" class="cta-nav">Sign Up</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">Launch Your Vision.<br> Faster Than Light.</h1>
+        <p class="hero-subtitle">The all-in-one platform engineered to get your product off the ground, with zero
+          friction and maximum impact.</p>
+        <div class="cta-group">
+          <button class="cta-main">Start Free Trial 🚀</button>
+          <button class="cta-secondary">Watch Demo</button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="mockup-card" id="mockup-card-1">
+          <h3>Focus Feature 1</h3>
+          <p>Simplified deployment process.</p>
+        </div>
+        <div class="mockup-card" id="mockup-card-2">
+          <h3>Focus Feature 2</h3>
+          <p>Real-time analytics dashboard.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="feature-section">
+      <h2>Built for Speed and Scale</h2>
+      <div class="tabs-container">
+        <div class="tab-buttons">
+          <button data-tab="deployment" class="active">Deployment</button>
+          <button data-tab="analytics">Analytics</button>
+          <button data-tab="support">24/7 Support</button>
+        </div>
+        <div class="tab-content">
+          <div id="deployment" class="tab-pane active">
+            <h3>One-Click Deployment</h3>
+            <p>Go live in seconds, not hours. Our streamlined process eliminates configuration headaches so you can
+              focus on building.</p>
+          </div>
+          <div id="analytics" class="tab-pane">
+            <h3>Deep-Dive Analytics</h3>
+            <p>Understand your users with real-time, customizable metrics. Track every event without writing complex
+              tracking code.</p>
+          </div>
+          <div id="support" class="tab-pane">
+            <h3>Dedicated Support Team</h3>
+            <p>Whenever you need help, our global team of experts is ready. Get fast, friendly answers around the clock.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof-section" id="social-proof">
+      <h2>Trusted by innovators worldwide</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p>"AstroLaunch cut our deployment time by 80%. It's intuitive, powerful, and essential for fast-moving
+            teams."</p>
+          <div class="author">
+            <span class="name">Jane Doe</span>
+            <span class="title">CTO, Synergy Corp</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p>"The real-time analytics are a game-changer. We finally understand user behavior without the engineering
+            overhead."</p>
+          <div class="author">
+            <span class="name">Mark Chen</span>
+            <span class="title">Founder, CodeBloom</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p>"Incredible support and a platform that just works. We saw immediate ROI after switching to AstroLaunch."
+          </p>
+          <div class="author">
+            <span class="name">Sarah Lee</span>
+            <span class="title">Product Lead, Velocity Labs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-section" id="pricing">
+      <h2>Flexible Plans for Every Stage</h2>
+      <div class="pricing-grid">
+
+        <div class="price-card">
+          <h3>Starter</h3>
+          <p class="price">$19<span>/mo</span></p>
+          <p class="desc">Perfect for small teams and new projects.</p>
+          <ul>
+            <li>✅ 1 Deploy Environment</li>
+            <li>✅ Basic Analytics</li>
+            <li>✅ Community Support</li>
+            <li>✅ 10GB Storage</li>
+          </ul>
+          <button class="cta-pricing-secondary">Get Started</button>
+        </div>
+
+        <div class="price-card popular">
+          <h3>Pro</h3>
+          <p class="price">$59<span>/mo</span></p>
+          <p class="desc">For growing businesses needing scale and speed.</p>
+          <ul>
+            <li>✅ Unlimited Environments</li>
+            <li>✅ <strong>Advanced Analytics</strong></li>
+            <li>✅ Priority 24/7 Support</li>
+            <li>✅ 100GB Storage</li>
+          </ul>
+          <button class="cta-pricing-main">Start Pro Trial</button>
+          <div class="popular-tag">Most Popular</div>
+        </div>
+
+        <div class="price-card">
+          <h3>Enterprise</h3>
+          <p class="price">Contact Us</p>
+          <p class="desc">Dedicated resources for large organizations.</p>
+          <ul>
+            <li>✅ Custom Limits</li>
+            <li>✅ Dedicated Infrastructure</li>
+            <li>✅ White-Glove Support</li>
+            <li>✅ On-Premise Options</li>
+          </ul>
+          <button class="cta-pricing-secondary">Request Demo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <h2>Ready to Launch? Get in Touch.</h2>
+      <p class="contact-subtitle">Have questions or need a custom solution? Our team is here to help you get started
+        today.</p>
+
+      <form class="contact-form" action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Your Name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required
+            placeholder="Tell us about your project..."></textarea>
+        </div>
+        <button type="submit" class="cta-main contact-submit-btn">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 AstroLaunch, Inc.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
